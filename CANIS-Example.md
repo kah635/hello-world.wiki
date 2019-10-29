@@ -6,6 +6,7 @@
 
 | Left-aligned | Center-aligned | Right-aligned |
 | :---         |     :---:      |          ---: |
+| left          | center          | right          |
 
 | `highlighted background` | Make text *in italics* |
 
